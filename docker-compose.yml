@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17 # Using the latest stable version
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: paytm_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data # <--- THIS IS THE VOLUME
+
+volumes:
+  postgres_data: # This creates a named volume managed by Docker

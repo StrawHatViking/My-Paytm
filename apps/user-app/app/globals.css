@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "@repo/tailwind-config";
+
+/* 
+  1. ../     -> takes you to /user-app
+  2. ../../  -> takes you to /apps
+  3. ../../../ -> takes you to the Project Root (/Paytm-app)
+*/
+
+@source "../../../packages/ui/src*.tsx";
